@@ -1,7 +1,7 @@
 # [Home](https://github.com/MarvinMirror/MarvinMirror/wiki)
 # [Getting Started](https://github.com/MarvinMirror/MarvinMirror/wiki/Getting-Started)
 ### [Developing on a Mac](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac)
-Setting up the Repo
+[Setting up the Repo](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac#setting-up-the-repo)
 
 Adding A Feature
 ### Keys and Sensitive Info
