@@ -1,8 +1,8 @@
 # Home
 # Getting Started
-Installing on Raspberry Pi 3
-
 Hardware
+
+Installing on Raspberry Pi 3
 ### Developing on a Mac
 Setting up the Repo
 
