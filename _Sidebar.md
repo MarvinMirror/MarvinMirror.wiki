@@ -13,7 +13,8 @@
 
 [Installing on Raspberry Pi 3](https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror#installing-on-raspberry-pi-3)
 # How To Use
-* ### Standard Features
+Interacting with Marvin
+### Standard Features
   * Help
   * Local Time
   * Weather and Forecast
@@ -22,7 +23,7 @@
   * Wikipedia
   * Photo Booth
   * Authors
-* ### Custom 42 Features
+### Custom 42 Features
   * Cantina Menu
   * Event Calendar
   * Student Info
