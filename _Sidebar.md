@@ -1,8 +1,5 @@
 # [Home](https://github.com/MarvinMirror/MarvinMirror/wiki)
 # [Getting Started](https://github.com/MarvinMirror/MarvinMirror/wiki/Getting-Started)
-Hardware
-
-Installing on Raspberry Pi 3
 ### [Developing on a Mac](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac)
 Setting up the Repo
 
@@ -11,8 +8,11 @@ Adding A Feature
 Node-js Environment Variables (.env)
 
 Google Speech API Key (google_key.json)
+### Build Your Own Mirror
+Hardware
+
+Installing on Raspberry Pi 3
 # How To Use
-Default Features
 * ### Standard Features
   * Help
   * Local Time
