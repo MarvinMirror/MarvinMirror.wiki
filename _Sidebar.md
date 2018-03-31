@@ -13,7 +13,7 @@
 
 [Installing on Raspberry Pi 3](https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror#installing-on-raspberry-pi-3)
 # How To Use
-Interacting with Marvin
+### Interacting with Marvin
 ### Standard Features
   * Help
   * Local Time
