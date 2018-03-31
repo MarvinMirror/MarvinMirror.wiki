@@ -3,7 +3,7 @@
 Hardware
 
 Installing on Raspberry Pi 3
-### Developing on a Mac
+### [Developing on a Mac](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac)
 Setting up the Repo
 
 Adding A Feature
