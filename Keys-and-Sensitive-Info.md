@@ -1,3 +1,3 @@
-# Google Speech API Key (google_key.json)
+# Google Speech API Key
 
-# Node-js Environment Variables (.env)
+# Node-js Environment Variables
