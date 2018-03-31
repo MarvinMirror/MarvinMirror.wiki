@@ -11,7 +11,7 @@
 ### [Build Your Own Mirror](https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror)
 [Hardware](https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror#hardware)
 
-[Installing on Raspberry Pi 3]((https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror#installing-on-raspberry-pi-3)
+[Installing on Raspberry Pi 3](https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror#installing-on-raspberry-pi-3)
 # How To Use
 * ### Standard Features
   * Help
