@@ -5,9 +5,9 @@
 
 [Adding A Feature](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac#adding-a-feature)
 ### Keys and Sensitive Info
-Node-js Environment Variables (.env)
-
 Google Speech API Key (google_key.json)
+
+Node-js Environment Variables (.env)
 ### Build Your Own Mirror
 Hardware
 
