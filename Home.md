@@ -18,11 +18,3 @@ We on the Marvin's Mirror team hope this project will be alluring to current and
 [[images/features/standby_mode.png]]
 [[images/features/dialog_start.png]]
 [[images/features/dialog_result.png]]
-
-## Architecture
-
-...
-
-## Hardware
-
-....
