@@ -3,7 +3,7 @@
 ### [Developing on a Mac](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac)
 [Setting up the Repo](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac#setting-up-the-repo)
 
-Adding A Feature
+[Adding A Feature](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac#adding-a-feature)
 ### Keys and Sensitive Info
 Node-js Environment Variables (.env)
 
