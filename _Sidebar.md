@@ -12,7 +12,7 @@
 [Hardware](https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror#hardware)
 
 [Installing on Raspberry Pi 3](https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror#installing-on-raspberry-pi-3)
-# How To Use
+# Using the Mirror
 ### Interacting with Marvin
 ### Standard Features
   * Help
