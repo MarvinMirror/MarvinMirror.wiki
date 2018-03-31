@@ -1,9 +1,11 @@
 # Home
 # Getting Started
 For Developing on a Mac
+
 Installing on Raspberry Pi 3
 ## Keys and Sensitive Info
 Node-js Environment Variables (.env)
+
 Google Speech API Key (google_key.json)
 # How To Use
 Default Features
