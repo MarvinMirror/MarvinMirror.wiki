@@ -3,6 +3,8 @@
 For Developing on a Mac
 
 Installing on Raspberry Pi 3
+
+Hardware
 ## Keys and Sensitive Info
 Node-js Environment Variables (.env)
 
