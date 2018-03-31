@@ -1,10 +1,12 @@
 # Home
 # Getting Started
-For Developing on a Mac
-
 Installing on Raspberry Pi 3
 
 Hardware
+###Developing on a Mac
+Setting up the Repo
+
+Adding A Feature
 ### Keys and Sensitive Info
 Node-js Environment Variables (.env)
 
