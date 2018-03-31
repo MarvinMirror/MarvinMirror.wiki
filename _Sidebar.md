@@ -3,7 +3,7 @@
 Installing on Raspberry Pi 3
 
 Hardware
-###Developing on a Mac
+### Developing on a Mac
 Setting up the Repo
 
 Adding A Feature
