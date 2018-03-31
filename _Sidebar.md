@@ -13,7 +13,7 @@ Node-js Environment Variables (.env)
 Google Speech API Key (google_key.json)
 # How To Use
 Default Features
-* ### General
+* ### Standard Features
   * Help
   * Local Time
   * Weather and Forecast
