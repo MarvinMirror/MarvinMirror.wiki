@@ -5,7 +5,7 @@ For Developing on a Mac
 Installing on Raspberry Pi 3
 
 Hardware
-## Keys and Sensitive Info
+### Keys and Sensitive Info
 Node-js Environment Variables (.env)
 
 Google Speech API Key (google_key.json)
