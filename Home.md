@@ -7,8 +7,9 @@ Marvin's Mirror is a custom, voice-controlled personal assistant—like Siri or 
 
 We on the Marvin's Mirror team hope this project will be alluring to current and prospective students, will wow guests of the 42 Silicon Valley campus, and will inspire some to either want to add features to the mirror or take up their own projects of such scope that's way beyond the typical personal assignment.
 
-***
-Welcome to the MarvinMirror wiki!
+# Getting Started 
+# Using Marvin
+# Marvin's Built-In Features
 
 ## Features list
 1. [Time](https://github.com/MarvinMirror/MarvinMirror/wiki/Feature:-Time)
