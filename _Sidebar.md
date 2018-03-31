@@ -4,10 +4,10 @@
 [Setting up the Repo](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac#setting-up-the-repo)
 
 [Adding A Feature](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac#adding-a-feature)
-### Keys and Sensitive Info
-Google Speech API Key (google_key.json)
+### [Keys and Sensitive Info](https://github.com/MarvinMirror/MarvinMirror/wiki/Keys-and-Sensitive-Info)
+[Google Speech API Key](https://github.com/MarvinMirror/MarvinMirror/wiki/Keys-and-Sensitive-Info#google-speech-api-key)
 
-Node-js Environment Variables (.env)
+[Node-js Environment Variables](https://github.com/MarvinMirror/MarvinMirror/wiki/Keys-and-Sensitive-Info#node-js-environment-variables)
 ### Build Your Own Mirror
 Hardware
 
