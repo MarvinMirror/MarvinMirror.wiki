@@ -23,9 +23,9 @@
   * [Photo Booth](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#Photo-Booth)
   * [Authors](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#Authors)
 ### [Custom 42 Features](https://github.com/MarvinMirror/MarvinMirror/wiki/Custom-42-Features)
-  * Cantina Menu
-  * Event Calendar
-  * Student Info
-  * Student Location
-  * Best Projects
-  * Corrections
+  * [Cantina Menu](https://github.com/MarvinMirror/MarvinMirror/wiki/Custom-42-Features#cantina-menu)
+  * [Event Calendar](https://github.com/MarvinMirror/MarvinMirror/wiki/Custom-42-Features#event-calendar)
+  * [Student Info](https://github.com/MarvinMirror/MarvinMirror/wiki/Custom-42-Features#student-info)
+  * [Student Location](https://github.com/MarvinMirror/MarvinMirror/wiki/Custom-42-Features#student-location)
+  * [Best Projects](https://github.com/MarvinMirror/MarvinMirror/wiki/Custom-42-Features#best-projects)
+  * [Corrections](https://github.com/MarvinMirror/MarvinMirror/wiki/Custom-42-Features#corrections)
