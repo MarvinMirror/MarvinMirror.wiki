@@ -14,14 +14,14 @@
 [Installing on Raspberry Pi 3](https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror#installing-on-raspberry-pi-3)
 # [Using the Mirror](https://github.com/MarvinMirror/MarvinMirror/wiki/Using-the-Mirror)
 ### [Standard Features](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features)
-  [* Help](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#help)
-  * Local Time
-  * Weather and Forecast
-  * News
-  * Word of the Day
-  * Wikipedia
-  * Photo Booth
-  * Authors
+  * [Help](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#help)
+  * [Local] Time(https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#Local)
+  * [Weather] and Forecast(https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#Weather)
+  * [News](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#News)
+  * [Word of the Day](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#Word-of-the-Day)
+  * [Wikipedia](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#Wikipedia)
+  * [Photo Booth](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#Photo-Booth)
+  * [Authors](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#Authors)
 ### [Custom 42 Features](https://github.com/MarvinMirror/MarvinMirror/wiki/Custom-42-Features)
   * Cantina Menu
   * Event Calendar
