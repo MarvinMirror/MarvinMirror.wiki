@@ -22,7 +22,7 @@
   * Wikipedia
   * Photo Booth
   * Authors
-### Custom 42 Features
+### [Custom 42 Features](https://github.com/MarvinMirror/MarvinMirror/wiki/Custom-42-Features)
   * Cantina Menu
   * Event Calendar
   * Student Info
