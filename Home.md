@@ -1,4 +1,4 @@
-[[images/logo2.png]]
+[[images/logo.png]]
 
 # What is Marvin's Mirror?
 Nearing the end of their first year as programmers at the 42 Silicon Valley school of coding, four students were inspired to build a project that would serve as a utility for the school and its guests as well as be a shining display of cool technology and exhibit the unbounded capabilities of 42 SV students. This project was to build a smart mirror that became known as Marvin's Mirror.
