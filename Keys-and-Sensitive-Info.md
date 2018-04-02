@@ -7,6 +7,10 @@ Because we use these pseudo-environment variables to access our API keys and sen
 
 ### MARVIN_DB: Atlas Mongo Database Connection
 ### MARVIN_WEATHER: openweathermap.org API
+1. Navigate to (https://home.openweathermap.org/users/sign_up) and create an account.
+1. From your dashboard, click on the "API keys" tab.
+1. Copy the default key or create a new key to copy into your .env file.
+1. Locate MARVIN_WEATHER= in your .env file and copy your key string to the right side (no quotes or brackets).
 ### MARVIN_42: 42 School API
 ### MARVIN_FB: The Facebook API
 ### MARVIN_SLACK: The Slack API
