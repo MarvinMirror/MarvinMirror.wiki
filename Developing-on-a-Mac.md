@@ -17,6 +17,6 @@ sudo npm install --unsafe-perm=true
 ```
 Marvin and all dependencies should now be installed!
 
-Last step in setup to be able to launch Marvin is to create your config/google_key.json file and create and fill your .env file.
+Last step in setup to be able to launch Marvin is to [create your config/google_key.json file](https://github.com/MarvinMirror/MarvinMirror/wiki/Keys-and-Sensitive-Info#google-speech-api-key) and [create and fill your .env file](https://github.com/MarvinMirror/MarvinMirror/wiki/Keys-and-Sensitive-Info#node-js-environment-variables).
 
 # Adding a Feature
