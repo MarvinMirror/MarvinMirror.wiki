@@ -1,19 +1,25 @@
 Features that are standard
 ## Help
-[[images/screenshots/help1.png]]
-[[images/screenshots/help2.png]]
+<img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/help1.png" width="300px">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/help2.png" width="300px">
+
 ## Local Time
-[[images/screenshots/localtime.png]]
+<img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/localtime.png" width="300px">
+
 ## Weather and Forecast
-[[images/screenshots/weather.png]]
-[[images/screenshots/forecast1.png]]
-[[images/screenshots/forecast2.png]]
+<img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/weather.png" width="300px">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/forecast1.png" width="300px">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/forecast2.png" width="300px">
+
 ## News
-[[images/screenshots/news.png]]
+<img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/news.png" width="300px">
+
 ## Word of the Day
-[[images/screenshots/WOD.png]]
+<img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/WOD.png" width="300px">
+
 ## Wikipedia
-[[images/screenshots/wikiDefinition.png]]
+<img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/wikiDefinition.png" width="300px">
+
 ## Photo Booth
 ## Authors
-[[images/screenshots/authors.png]]
+<img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/authors.png" width="300px">
