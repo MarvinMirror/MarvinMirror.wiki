@@ -1,7 +1,7 @@
 # Google Speech API Key
 
 # Node-js Environment Variables
-Marvin's Mirror uses the Node package ["dotenv'](https://www.npmjs.com/package/dotenv). This package looks in the root of your repository (or at a specified path)for a text file simply called '.env' and appends its contents to process.env which is accessible throughout your application.
+Marvin's Mirror uses the Node package ["dotenv"](https://www.npmjs.com/package/dotenv). This package looks in the root of your repository (or at a specified path)for a text file simply called '.env' and appends its contents to process.env which is accessible throughout your application.
 
 Because we use these pseudo-environment variables to access our API keys and sensitive information, the our .env file is gitignored. Simply change the name of ".env_empty" to ".env" in the root of ~/Path/To/MarvinMirror and fill in your own keys. Below are links and instructions for filling in our default dotenv variables.
 
@@ -19,6 +19,10 @@ Because we use these pseudo-environment variables to access our API keys and sen
 1. Fill out the fields for creating a new application. URL and URI can be http://www.google.com.
 1. Your app now has a client UID and SECRET. You will use both of these to generate your first tokens. Once the tokens are uploaded to your database, they will be automatically regenerated as necessary.
 ### MARVIN_FB: The Facebook API
+1. Head to https://developers.facebook.com/docs/javascript/reference/FB.api to get the main documentation page for the Facebook API.
+1. Click the "Get Started" button in the top-right corner and register a developer account.
+1. Navigate to "Settings: Basic" on your left-hand nav menu from the developers dashboard. 
+***Need privacy and terms url stuff for here ask Nastya**
 ### MARVIN_SLACK: The Slack API
 ### MARVIN_WORDNIK: Word of the Day
 ### MARVIN_NEWS: Collective News API
