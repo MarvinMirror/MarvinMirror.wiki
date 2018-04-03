@@ -1,6 +1,6 @@
 ## Cantina Menu
-<img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/cantina1.png" width="300px" height="532px">
-<img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/cantina2.png" width="300px" height="532px">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/cantinaToday.png" width="300px" height="532px">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/cantinaTomorrow.png" width="300px" height="532px">
 
 ## Event Calendar
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/eventsMonth.png" width="300px" height="532px">
