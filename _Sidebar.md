@@ -1,8 +1,8 @@
 # [Home](https://github.com/MarvinMirror/MarvinMirror/wiki)
-# [Getting Started](https://github.com/MarvinMirror/MarvinMirror/wiki/Getting-Started)
-[What is Marvin's Mirror?](https://github.com/MarvinMirror/MarvinMirror/wiki/Getting-Started)
+[What is Marvin's Mirror?](https://github.com/MarvinMirror/MarvinMirror/wiki)
 
-[Our Team](https://github.com/MarvinMirror/MarvinMirror/wiki/Getting-Started#Our-Team)
+[Our Team](https://github.com/MarvinMirror/MarvinMirror/wiki#Our-Team)
+# [Getting Started](https://github.com/MarvinMirror/MarvinMirror/wiki/Getting-Started)
 ### [Developing on a Mac](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac)
 [Setting up the Repo](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac#setting-up-the-repo)
 
