@@ -1,5 +1,8 @@
-Features that are standard
 ## Help
+The help feature is essential to make the use of Marvin more intuitive. If a curious user stands in front of the mirror for more than a minute, he or she will be prompted to query Marvin with "What can you do?"
+
+Each time this query is made, Marvin will choose a random array of seven features with their "intents" and an example query to access that feature.
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/help1.png" width="300px" height="532px">
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/help2.png" width="300px" height="532px">
 
