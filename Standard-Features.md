@@ -25,6 +25,8 @@ For the forecast, openweathermaps provides us with weather projections at 3-hour
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/forecast2.png" width="300px" height="532px">
 
 ## News
+In case anyone would like a quick update of current events, we added a news-blurb feature to Marvin from sources we thought our users might find relevant. Marvin queries the API at https://newsapi.org to retrieve headlines from Wired, CNN, TechCrunch, BBC News, and Mashable and displays the results to the screen.
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/news.png" width="300px" height="532px">
 
 ## Word of the Day
