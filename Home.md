@@ -8,9 +8,53 @@ Marvin's Mirror is a custom, voice-controlled personal assistant—like Siri or 
 We on the Marvin's Mirror team hope this project will be alluring to current and prospective students, will wow guests of the 42 Silicon Valley campus, and will inspire some to either want to add features to the mirror or take up their own projects of such scope that's way beyond the typical personal assignment.
 # Our Team
 [[images/team/team.jpg]]
-<div>
+
+---
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/team/nastya_z.jpg" width="200px" height="300px">
-</div>
+
+**Team Member:** Anastasia (Nastya) Zimina
+
+**Hometown:** Moscow, Russia
+
+**Roles:** Project Manager, Developer
+
+**Background:** Masters in Economics, Lomonosov Moscow State University
+
+**Interests:** Drawing, family
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/team/janea.jpg" width="200px" height="300px">
+
+**Team Member:** Eugeniu (Janea) Popa
+
+**Hometown:** Chisinau, Moldova
+
+**Roles:** Project Visionary, Hardware Expert, Developer
+
+**Background:** Mechanical Engineering
+
+**Interests:** Art, architecture
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/team/kyle.jpg" width="200px" height="300px">
+
+**Team Member:** Kyle Murray
+
+**Hometown:** Martinez, California, USA
+
+**Roles:** Lead Developer, Web Designer
+
+**Background:** Bachelors in Economics, California Polytechnic State University, San Luis Obispo
+
+**Interests:** Dancing, disc golf
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/team/nastya_d.jpg" width="200px" height="300px">
+
+**Team Member:** Anastasiia (Nastya) Dosiak
+
+**Hometown:** Sokyryany, Chernivets'ka oblast, Ukraine
+
+**Roles:** Developer
+
+**Background:** Masters in Applied Mathematics, State University 'Lviv Polytechnics'
+
+**Interests:** Painting, gym
