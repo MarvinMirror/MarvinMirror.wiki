@@ -41,4 +41,6 @@ We thought it would be useful to have a feature that a user could use over and o
 
 ## Photo Booth
 ## Authors
+In case the users would like to know who came up with the idea for the mirror personal assistant, we added a feature to showcase our wonderful countenances (as well as an idea of our variety of birthplaces). You can try "Who made you?" or, for a little more fun, "Who's your daddy?"
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/authors.png" width="300px" height="532px">
