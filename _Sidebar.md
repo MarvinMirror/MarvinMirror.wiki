@@ -24,7 +24,7 @@
   * [Word of the Day](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#Word-of-the-Day)
   * [Wikipedia](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#Wikipedia)
   * [Photo Booth](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#Photo-Booth)
-  * [Authors](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#Authors)
+  * [Authors](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#authors)
 ### [Custom 42 Features](https://github.com/MarvinMirror/MarvinMirror/wiki/Custom-42-Features)
   * [Cantina Menu](https://github.com/MarvinMirror/MarvinMirror/wiki/Custom-42-Features#cantina-menu)
   * [Event Calendar](https://github.com/MarvinMirror/MarvinMirror/wiki/Custom-42-Features#event-calendar)
