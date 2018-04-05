@@ -25,14 +25,18 @@ For the forecast, openweathermaps provides us with weather projections at 3-hour
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/forecast2.png" width="300px" height="532px">
 
 ## News
-In case anyone would like a quick update of current events, we added a news-blurb feature to Marvin from sources we thought our users might find relevant. Marvin queries the API at https://newsapi.org to retrieve headlines from Wired, CNN, TechCrunch, BBC News, and Mashable and displays the results to the screen.
+In case anyone would like a quick update of current events, we added a news-blurb feature to Marvin from sources we thought our users might find relevant. Marvin queries the API at https://newsapi.org to retrieve headlines from Wired, CNN, TechCrunch, BBC News, and Mashable and displays the results to the screen. For a news update, just ask Marvin, "What's in the news?"
 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/news.png" width="300px" height="532px">
 
 ## Word of the Day
+For the Word of the Day, Marvin reaches out to the API at http://developer.wordnik.com for a daily word and definition. A fun, easy feature to build and implement. Ask Marvin, "What's the word of the day?"
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/WOD.png" width="300px" height="532px">
 
 ## Wikipedia
+We thought it would be useful to have a feature that a user could use over and over again, with just one intent attached to any "attribute" the user would like to know more about. Marvin queries the API at https://en.wikipedia.org/w/api.php to grab the requested information for the user. It's a simple as asking Marvin, "What is [subject]?"
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/wikiDefinition.png" width="300px" height="532px">
 
 ## Photo Booth
