@@ -3,10 +3,9 @@
 
 [Our Team](https://github.com/MarvinMirror/MarvinMirror/wiki#our-team)
 # [Getting Started](https://github.com/MarvinMirror/MarvinMirror/wiki/Getting-Started)
-### [Developing on a Mac](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac)
 [Setting up the Repo](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac#setting-up-the-repo)
 
-[Adding A Feature](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac#adding-a-feature)
+### [Adding A Feature](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac#adding-a-feature)
 ### [Keys and Sensitive Info](https://github.com/MarvinMirror/MarvinMirror/wiki/keys-and-sensitive-info)
 [Google Speech API Key](https://github.com/MarvinMirror/MarvinMirror/wiki/Keys-and-Sensitive-Info#google-speech-api-key)
 
