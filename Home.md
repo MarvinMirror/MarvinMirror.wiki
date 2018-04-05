@@ -8,7 +8,9 @@ Marvin's Mirror is a custom, voice-controlled personal assistant—like Siri or 
 We on the Marvin's Mirror team hope this project will be alluring to current and prospective students, will wow guests of the 42 Silicon Valley campus, and will inspire some to either want to add features to the mirror or take up their own projects of such scope that's way beyond the typical personal assignment.
 # Our Team
 [[images/team/team.jpg]]
+<div>
 <img src="/MarvinMirror/MarvinMirror/wiki/images/team/nastya_z.jpg" width="200px" height="300px">
+</div>
 <img src="/MarvinMirror/MarvinMirror/wiki/images/team/janea.jpg" width="200px" height="300px">
 <img src="/MarvinMirror/MarvinMirror/wiki/images/team/kyle.jpg" width="200px" height="300px">
 <img src="/MarvinMirror/MarvinMirror/wiki/images/team/nastya_d.jpg" width="200px" height="300px">
