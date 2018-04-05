@@ -23,6 +23,8 @@ We on the Marvin's Mirror team hope this project will be alluring to current and
 
 **Interests:** Drawing, family
 
+---
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/team/janea.jpg" width="200px" height="300px">
 
 **Team Member:** Eugeniu (Janea) Popa
@@ -35,6 +37,8 @@ We on the Marvin's Mirror team hope this project will be alluring to current and
 
 **Interests:** Art, architecture
 
+---
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/team/kyle.jpg" width="200px" height="300px">
 
 **Team Member:** Kyle Murray
@@ -46,6 +50,8 @@ We on the Marvin's Mirror team hope this project will be alluring to current and
 **Background:** Bachelors in Economics, California Polytechnic State University, San Luis Obispo
 
 **Interests:** Dancing, disc golf
+
+---
 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/team/nastya_d.jpg" width="200px" height="300px">
 
