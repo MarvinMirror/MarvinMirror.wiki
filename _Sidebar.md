@@ -5,11 +5,12 @@
 # [Getting Started](https://github.com/MarvinMirror/MarvinMirror/wiki/Getting-Started)
 [Setting up the Repo](https://github.com/MarvinMirror/MarvinMirror/wiki/Developing-on-a-Mac#setting-up-the-repo)
 
-### Adding A Feature
 ### [Keys and Sensitive Info](https://github.com/MarvinMirror/MarvinMirror/wiki/keys-and-sensitive-info)
 [Google Speech API Key](https://github.com/MarvinMirror/MarvinMirror/wiki/Keys-and-Sensitive-Info#google-speech-api-key)
 
 [Node-js Environment Variables](https://github.com/MarvinMirror/MarvinMirror/wiki/Keys-and-Sensitive-Info#node-js-environment-variables)
+
+### Adding A Feature
 ### [Build Your Own Mirror](https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror)
 [Hardware](https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror#hardware)
 
