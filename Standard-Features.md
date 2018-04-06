@@ -39,18 +39,6 @@ We thought it would be useful to have a feature that a user could use over and o
 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/wikiDefinition.png" width="300px" height="532px">
 
-# Calendar
-Shows a calendar for the month, week or a day, depending on user's request.
-
-We are using “FullCalendar” - a jQuery plugin that provides a full-sized, drag & drop calendar.
-More detailed information on FullCalendar plugin is here: https://fullcalendar.io/.
-The drag & drop functionality is not being used at all since the mirror is only voice control.
-Data for the calendar of events is retrieved from the 42 API.
-The default view for the Calendar is current month.
-It's a simple as asking Marvin, "Show me the calendar”, “Show me the calendar for the next week”, “Show me the calendar for [date]".
-
-<insert photo here>
-
 # Photo Booth
 # Authors
 In case the users would like to know who came up with the idea for the mirror personal assistant, we added a feature to showcase our wonderful countenances (as well as an idea of our variety of birthplaces). You can try "Who made you?" or, for a little more fun, "Who's your daddy?"
