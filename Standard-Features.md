@@ -40,7 +40,7 @@ We thought it would be useful to have a feature that a user could use over and o
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/wikiDefinition.png" width="300px" height="532px">
 
 # Photo Booth
-With what will probably end up being our most popular feature—especially with guests—we decided that we wanted Marvin to be able to snap a photo as a keepsake with a 42 Silicon Valley watermark. To get Marvin to take a picture of you (and your friends), just say, "Snap a photo!"
+With what will probably end up being our most popular feature—especially with guests—we decided that we wanted Marvin to be able to snap a photo as a keepsake with a 42 Silicon Valley watermark. To get Marvin to take a picture of you (and your friends), just say, "Snap a photo!" If you would like to receive a copy of the photo in your email inbox, have your phone ready with a QR code reader app open. You will be prompted to scan a code that will take you to our site where you can enter your email.
 
 # Authors
 In case the users would like to know who came up with the idea for the mirror personal assistant, we added a feature to showcase our wonderful countenances (as well as an idea of our variety of birthplaces). You can try "Who made you?" or, for a little more fun, "Who's your daddy?"
