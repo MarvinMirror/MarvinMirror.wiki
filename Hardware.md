@@ -1,9 +1,9 @@
 # Parts
 <img src="/MarvinMirror/MarvinMirror/wiki/images/hardware/RPi3.jpg" height="150px"><br>
-**Item:** [Raspberry Pi 3 Model B](https://www.amazon.comRaspberryPiRASPBERRYPI3MODB-1GBModelMotherboarddpB01CD5VC92ref=sr_1_3s=electronics&ie=UTF8&qid=1522275726&sr=1-3&keywords=raspberry+pi+3)
+**Item:** [Raspberry Pi 3 Model B](https://www.amazon.com/Raspberry-Pi-RASPBERRYPI3-MODB-1GB-Model-Motherboard/dp/B01CD5VC92)
 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/hardware/Monitor.jpg" height="150px"><br>
-**Item:** [Monitor (Any monitor with HDMI input and not too much thickness should work)](https://www.amazon.com/HP-Pavilion-21-5-Inch-HDMI-Monitor/dp/B015WCV70W/ref=sr_1_3?ie=UTF8&qid=1523403238&sr=8-3&keywords=monitor+hdmi)
+**Item:** [Monitor (Any monitor with HDMI input and not too much thickness should work)](https://www.amazon.com/HP-Pavilion-21-5-Inch-HDMI-Monitor/dp/B015WCV70W)
 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/hardware/AcrylicMirror.jpg" height="150px"><br>
 **Item:** Raspberry Pi 3 Model B
