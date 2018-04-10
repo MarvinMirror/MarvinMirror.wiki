@@ -12,7 +12,7 @@
 
 ### Adding A Feature
 # [Build Your Own Mirror](https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror)
-### [Hardware](https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror#hardware)
+### [Hardware](https://github.com/MarvinMirror/MarvinMirror/wiki/Hardware)
 Parts
 
 Assembly
