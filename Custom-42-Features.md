@@ -5,6 +5,8 @@ Another contender for most popular feature amongst 42 students is an updated Can
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/cantinaTomorrow.png" width="300px" height="532px">
 
 # Event Calendar
+It's not always easy keeping up with the goings-on at 42 Silicon Valley. That's why we made a feature that puts the 42 Intra's event logs at the reach of a few voice commands. It would obviously be impossible to display full details for every event for a whole month on screen at once, so we recommend telling Marvin, "Show me the events calendar," or, "Show me 42's events for this week." Once you've identified a date with events and want the full details, ask Marvin to "Show me events for [date in question]."
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/eventsMonth.png" width="300px" height="532px">
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/eventsWeek.png" width="300px" height="532px">
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/eventsDay.png" width="300px" height="532px">
