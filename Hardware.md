@@ -15,20 +15,20 @@
 **Item:** [2" x 3" Studs](https://www.homedepot.com/p/2-in-x-3-in-x-96-in-Select-Kiln-Dried-Whitewood-Stud-845000/100038668?MERCH=REC-_-PIPHorizontal1_rr-_-202091220-_-100038668-_-N)
 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/hardware/PSEye.jpg" height="150px"><br>
-**Item:** 
+**Item:** [USB Microphone](https://www.amazon.com/dp/B0072I2240)
 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/hardware/powerSupply2p5V.jpg" height="150px"><br>
-**Item:** Raspberry Pi 3 Model B
+**Item:** [5V/2.5A Micro USB AC Adapter Charger](https://www.amazon.com/MFH-D-Supply-Charger-Adapter-Raspberry/dp/B073JDFML5)
 
 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/hardware/WifiNAdapter.jpg" height="150px"><br>
-**Item:** Raspberry Pi 3 Model B
+**Item:** [USB Wifi / 2.4 Ghz 300 Mbps Wireless N Adapter](https://www.amazon.com/7inovaTM-7U300A-Raspberry-Wireless-Antenna-Fast/dp/B00P9IYPF4)
 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/hardware/arducamForRPi.jpg" height="150px"><br>
-**Item:** Raspberry Pi 3 Model B
+**Item:** [5 Megapixel Mini Camera for Raspberry Pi](https://www.amazon.com/dp/B012V1HEP4)
 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/hardware/LEDStrip.jpg" height="150px"><br>
-**Item:** Raspberry Pi 3 Model B
+**Item:** [Flexible LED Strip](https://www.amazon.com/gp/product/B075F6NTKP)
 
 
 
