@@ -21,8 +21,8 @@ Because we use these pseudo-environment variables to access our API keys and sen
 ### MARVIN_FB: The Facebook API
 1. Head to https://developers.facebook.com/docs/javascript/reference/FB.api to get the main documentation page for the Facebook API.
 1. Click the "Get Started" button in the top-right corner and register a developer account.
-1. Navigate to "Settings: Basic" on your left-hand nav menu from the developers dashboard. 
-***Need privacy and terms url stuff for here ask Nastya**
+1. Navigate to "Settings: Basic" on your left-hand nav menu from the developers dashboard.
+1. Your Client ID and App Secret are available for you at the top of the page.
 ### MARVIN_SLACK: The Slack API
 ### MARVIN_WORDNIK: Word of the Day
 ### MARVIN_NEWS: Collective News API
