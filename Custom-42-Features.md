@@ -15,9 +15,13 @@ Once you've identified a date with events and want the full details, ask Marvin 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/eventsDay.png" width="300px" height="532px">
 
 # Student Info
+Our first foray into fetching data from 42's API was simply to get basic student information. If you'd like to know a little bit about a student and know their login, ask Marvin to "show me a student." Have your phone ready with QR scanner, as you'll be asked to input the student's login on our Heroku app using your mobile device.
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/studentInfo.png" width="300px" height="532px">
 
 # Student Location
+For more than a year after the start of 42 in Silicon Valley, there has been a growing need for locating students that are active in the lab, and now Marvin can do that for you! Say, "Show me a student on the map," and once again have your mobile device ready to enter student login information.
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/studentMap.png" width="300px" height="532px">
 
 # Best Projects
