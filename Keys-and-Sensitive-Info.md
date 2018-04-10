@@ -7,7 +7,7 @@ Because we use these pseudo-environment variables to access our API keys and sen
 
 ### MARVIN_DB: Atlas Mongo Database Connection
 ### MARVIN_WEATHER: openweathermap.org API
-1. Navigate to (https://home.openweathermap.org/users/sign_up) and create an account.
+1. Navigate to https://home.openweathermap.org/users/sign_up and create an account.
 1. From your dashboard, click on the "API keys" tab.
 1. Copy the default key or create a new key to copy into your .env file.
 1. Locate MARVIN_WEATHER= in your .env file and copy your key string to the right side (no quotes or brackets).
@@ -15,7 +15,7 @@ Because we use these pseudo-environment variables to access our API keys and sen
 **_Notice: This is for students of the 42 school only. If you do not have a valid intra login, you will not be able to use the app with the [Custom 42 Features](https://github.com/MarvinMirror/MarvinMirror/wiki/Custom-42-Features) enabled._**
 
 1. Log into your intra account.
-1. Use the left-side nav bar to navigate to the 42 API page or follow this link: (https://profile.intra.42.fr/oauth/applications/new).
+1. Use the left-side nav bar to navigate to the 42 API page or follow this link: https://profile.intra.42.fr/oauth/applications/new.
 1. Fill out the fields for creating a new application. URL and URI can be http://www.google.com.
 1. Your app now has a client UID and SECRET. You will use both of these to generate your first tokens. Once the tokens are uploaded to your database, they will be automatically regenerated as necessary.
 ### MARVIN_FB: The Facebook API
