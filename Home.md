@@ -45,7 +45,7 @@ We on the Marvin's Mirror team hope this project will be alluring to current and
 
 **Hometown:** Martinez, California, USA
 
-**Roles:** Lead Developer, Web Design
+**Roles:** Developer, Web Design
 
 **Background:** Bachelors in Economics, California Polytechnic State University, San Luis Obispo
 
