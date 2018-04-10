@@ -25,6 +25,9 @@ For more than a year after the start of 42 in Silicon Valley, there has been a g
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/studentMap.png" width="300px" height="532px">
 
 # Best Projects
+The "best projects" feature is kind of a "why not?" feature that was easy to add and mildly interesting to query. As with all student-specific information, you will need to have a QR scanner handy as you ask Marvin to "Show me a student's best projects," and enter the login to show the desired student's top 5 scoring projects.
+
 <img src="/MarvinMirror/MarvinMirror/wiki/images/screenshots/bestProjects.png" width="300px" height="532px">
 
 # Corrections
+Handling corrections was a bit of a conundrum for us on the Marvin's Mirror team. Our project was advertised with this feature as a selling point but we soon realized that the scope of what we wanted to do would be minimized and the utility of the result would be relegated only to those who are late for corrections and want to quickly find their quarry without logging into the intra. However, if you know who you are correcting and are not late, you can just as easily use the regular map function for the same purpose! To not lose punctuality points, ask Marvin, "Where are my corrections?" and, as always with student functions, be ready with your QR scanner on your mobile device.
