@@ -16,7 +16,7 @@
 [Parts](https://github.com/MarvinMirror/MarvinMirror/wiki/Hardware#parts)
 
 [Assembly](https://github.com/MarvinMirror/MarvinMirror/wiki/Hardware#assembly)
-### [Installing Marvin's Software on Raspberry Pi 3](https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror#installing-on-raspberry-pi-3)
+### [Installing Marvin's Software on Raspberry Pi 3](https://github.com/MarvinMirror/MarvinMirror/wiki/Installing-the-Software-on-the-Pi)
 # [Using the Mirror](https://github.com/MarvinMirror/MarvinMirror/wiki/Using-the-Mirror)
 ### [Standard Features](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features)
   * [Help](https://github.com/MarvinMirror/MarvinMirror/wiki/Standard-Features#help)
