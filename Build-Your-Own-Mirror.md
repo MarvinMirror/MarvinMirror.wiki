@@ -4,4 +4,4 @@ Overall, the setup for Marvin's hardware is pretty straightforward. The project 
 
 ### [Hardware](https://github.com/MarvinMirror/MarvinMirror/wiki/Hardware)
 
-### [Installing Marvin's Software on Raspberry Pi 3](
+### [Installing Marvin's Software on Raspberry Pi 3](https://github.com/MarvinMirror/MarvinMirror/wiki/Installing-the-Software-on-the-Pi)
