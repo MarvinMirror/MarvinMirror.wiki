@@ -12,13 +12,13 @@
 #### Let's get some code down
 * Because we will be using at least one function for DOM management that the Marvin's Mirror team has already created, let's bring in the object containing our pre-built functions:
 
-`const manageDOM = require("../src/manageDOM");`
+`var manageDOM = require("../src/manageDOM");`
 
 _The 'manageDOM' object contains functions to create the self-destructing overlay 'popup' which will display all of your feature's contents, as well as the 'array2Div' function, which takes an array and creates repeating divs with a specified class name and unique IDs_
 
 * To be able to know what day it is, we will also be using the 'moment' package from our node modules:
 
-`const moment = require('moment');`
+`var moment = require('moment');`
 
 * For this, I think it would be fun if we had some generic responses for every day and some responses catered specifically to certain days of the week. Before we build our function, let's initialize some variables to contain Marvin's responses:
 
