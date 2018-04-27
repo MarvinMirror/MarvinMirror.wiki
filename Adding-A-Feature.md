@@ -30,3 +30,22 @@ _The 'manageDOM' object contains functions to create the self-destructing overla
   * For generic, an example might be, "I think you ought to know I'm feeling very depressed."
   * For a daily response, something like: "Funny how when you think it can't possibly get any worse, it's Monday."
   * For more inspiration, just type "marvin hitchhiker's guide quotes" into google.
+
+#### Now let's write the function: howAreYou()
+_Much of our code for Marvin is written with ES6 syntax. It will not look too different from standard JavaScript syntax for our example, but please be aware of the following:_
+`var functionName = (args) => {}`
+_is the same as:_
+`functionName(args) {}`
+* Let's get our boilerplate started with creating the function and exporting it to the module's "exports" variable:
+
+[screenshot]
+
+* Now let's utilize our manageDOM "buildPopup()" function to create the full screen response overlay.
+  * Without an argument, the popup will last the pre-determined allotted time for the response. For development, let's start with an argument of 3000 (3sec) so that we can test repeatedly and quickly.
+
+[screenshot]
+
+* Grab the popup element with JavaScript's DOM document, create a container div for your text responses, and attach it as a child to the "popup" element.
+  * Give your container its class names. I chose "sup" as in "what's up" and "center-div", because our css will place anything with a center-div class in the vertical and horizontal center of its parent div.
+
+[screenshot]
