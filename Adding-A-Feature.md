@@ -94,6 +94,19 @@ _Note: the underscore in front of the filename is important!_
 `npm run compile:sass`
 
 ## Voice Control
+#### We have two main steps here: add a case to our command switchboard and to add an intent to wit.ai.
+#### You are not authorized to add an intent to the official Marvin's Mirror. I will show you how to create intents with wit.ai if you would like to make your own mirror.
+* In /src/command_execution, require the howAreYou module:
+
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/command-require.jpg" max-width="300px">
+
+* In the same file: add the result.intent with the howAreYou intent.
+
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/command-intent.jpg" max-width="300px">
+
+---
+
+### Wit.ai
 
 ---
 ### Final Notes:
