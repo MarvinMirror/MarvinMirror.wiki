@@ -71,7 +71,7 @@ _"rand" is not so straightforward as "dice". We need to achieve a random (Math.r
 #### Almost there! Test your program.
 * In the renderer/index.html file, add the following (or similar) to the bottom of the file.
 
-[screenshot]
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/dev-button.jpg" max-width="300px">
 
 _This creates a tester button that you can use as much as you want to find bugs or help tweak your program._
 
@@ -87,11 +87,13 @@ _Note: the underscore in front of the filename is important!_
 * In sass/main.scss, import your feature styling with `@import "components/howAreYou";`
 * How you style is up to you. All I've done, since the text will already be centered with "center-div" is:
 
-[screenshot]
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/sass.jpg" max-width="300px">
 
 * When you're ready to test your styling, compile it into Marvin's main stylesheet with the following command line code:
 
 `npm run compile:sass`
+
+## Voice Control
 
 ---
 ### Final Notes:
