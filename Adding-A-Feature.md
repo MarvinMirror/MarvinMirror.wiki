@@ -38,17 +38,17 @@ _is the same as:_
 `functionName(args) {}`
 * Let's get our boilerplate started with creating the function and exporting it to the module's "exports" variable:
 
-[screenshot]
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/init.jpg" max-width="300px">
 
 * Now let's utilize our manageDOM "buildPopup()" function to create the full screen response overlay.
   * Without an argument, the popup will last the pre-determined allotted time for the response. For development, let's start with an argument of 3000 (3sec) so that we can test repeatedly and quickly.
 
-[screenshot]
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/popup.jpg" max-width="300px">
 
 * Grab the popup element with JavaScript's DOM document, create a container div for your text responses, and attach it as a child to the "popup" element.
   * Give your container its class names. I chose "sup" as in "what's up" and "center-div", because our css will place anything with a center-div class in the vertical and horizontal center of its parent div.
 
-[screenshot]
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/dom.jpg" max-width="300px">
 
 ---
 #### This is the part of the code that will randomly pick responses. I will briefly explain the logic of the code without going into too much detail. Learning the syntax and understanding the code will be up to you!
@@ -58,12 +58,12 @@ _is the same as:_
   * rand: An integer variable to pick a random response from within the chosen array.
     * "dice" and "rand" could be one variable re-used. For my sanity, however, it's best to keep them separate.
 
-[screenshot]
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/variables.jpg" max-width="300px">
 
 * The function will pick whether to choose an array from the generic or by-day arrays based on the result of "dice".
   * Because there are so many more generic responses, I opted for a 70% chance of picking from the generics.
 * The last step is to pick a random response from the chosen array and use the DOM function "innerHTML" to put the text in a div.
 
-[screenshot]
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/logic.jpg" max-width="300px">
 
 _"rand" is not so straightforward as "dice". We need to achieve a random (Math.random) integer from a float (Math.floor) that is a valid reference within the length of the array (Math.min)_
