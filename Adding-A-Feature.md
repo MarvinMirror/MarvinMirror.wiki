@@ -49,3 +49,21 @@ _is the same as:_
   * Give your container its class names. I chose "sup" as in "what's up" and "center-div", because our css will place anything with a center-div class in the vertical and horizontal center of its parent div.
 
 [screenshot]
+
+---
+#### This is the part of the code that will randomly pick responses. I will briefly explain the logic of the code without going into too much detail. Learning the syntax and understanding the code will be up to you!
+* My approach invlolves initializing 3 variables:
+  * day: A snapshot of current time from the moment.js module, formatted to the full length of the day's name.
+  * dice: An integer variable to pick whether a generic or tailored-by-day response will be output.
+  * rand: An integer variable to pick a random response from within the chosen array.
+    * "dice" and "rand" could be one variable re-used. For my sanity, however, it's best to keep them separate.
+
+[screenshot]
+
+* The function will pick whether to choose an array from the generic or by-day arrays based on the result of "dice".
+  * Because there are so many more generic responses, I opted for a 70% chance of picking from the generics.
+* The last step is to pick a random response from the chosen array and use the DOM function "innerHTML" to put the text in a div.
+
+[screenshot]
+
+_"rand" is not so straightforward as "dice". We need to achieve a random (Math.random) integer from a float (Math.floor) that is a valid reference within the length of the array (Math.min)_
