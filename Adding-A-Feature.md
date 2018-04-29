@@ -67,3 +67,34 @@ _is the same as:_
 <img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/logic.jpg" max-width="300px">
 
 _"rand" is not so straightforward as "dice". We need to achieve a random (Math.random) integer from a float (Math.floor) that is a valid reference within the length of the array (Math.min)_
+
+#### Almost there! Test your program.
+* In the renderer/index.html file, add the following (or similar) to the bottom of the file.
+
+[screenshot]
+
+_This creates a tester button that you can use as much as you want to find bugs or help tweak your program._
+
+## Styling
+### Don't know Sass syntax? No problem; it's the same as CSS with some extra sugar. I'll step you through creating the files and compiling the stylesheet and you'll be good to go!
+
+* Create your sass file for styling the howAreYou feature:
+
+`touch sass/components/_howAreYou.scss`
+
+_Note: the underscore in front of the filename is important!_
+
+* In sass/main.scss, import your feature styling with `@import "components/howAreYou";`
+* How you style is up to you. All I've done, since the text will already be centered with "center-div" is:
+
+[screenshot]
+
+* When you're ready to test your styling, compile it into Marvin's main stylesheet with the following command line code:
+
+`npm run compile:sass`
+
+---
+### Final Notes:
+* Don't forget to remove your dev button for testing.
+* Also, remember to reset your popup build to no arguments: `manageDOM.buildPopup();`
+* This is one implementation of what can be done a thousand ways. Features are easy to add
