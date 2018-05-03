@@ -1,5 +1,7 @@
 # Google Speech API Key
 
+[go here](https://github.com/MarvinMirror/MarvinMirror/wiki/Google_api)
+
 # Node-js Environment Variables
 Marvin's Mirror uses the Node package ["dotenv"](https://www.npmjs.com/package/dotenv). This package looks in the root of your repository (or at a specified path)for a text file simply called '.env' and appends its contents to process.env which is accessible throughout your application.
 
