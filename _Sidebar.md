@@ -10,7 +10,7 @@
 
 [Node-js Environment Variables](https://github.com/MarvinMirror/MarvinMirror/wiki/Keys-and-Sensitive-Info#node-js-environment-variables)
 
-### Adding A Feature
+### [Adding A Feature](https://github.com/MarvinMirror/MarvinMirror/wiki/Adding-A-Feature)
 # [Build Your Own Mirror](https://github.com/MarvinMirror/MarvinMirror/wiki/Build-Your-Own-Mirror)
 ### [Hardware](https://github.com/MarvinMirror/MarvinMirror/wiki/Hardware)
 [Parts](https://github.com/MarvinMirror/MarvinMirror/wiki/Hardware#parts)
