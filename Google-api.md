@@ -18,7 +18,7 @@ At the end you'll see something like this:
 
 # Getting Speech API key
 
-First, let's create a new project. 
+1) First, let's create a new project. 
 Click on the drop-down Project menu.
 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/google/project_1.png" width="300px" height="150x">
@@ -27,15 +27,21 @@ And then add a new one with self_explanatory name.
 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/google/project_2.png" width="300px" height="150x">
 
-<img src="/MarvinMirror/MarvinMirror/wiki/images/google/project_3.png" width="300px" height="150x">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/google/project_3.png" width="250px" height="150x">
 
 It'll take for about a minute to appear on your Project list. 
 
-So change your project from 'My First Project' to the newly created one. 
+2) So change your project from 'My First Project' to the newly created one. 
 
 You'll see Console Panel.
 
-Go to APIs & Services to choose APIs you'll use.
+Next stop is APIs & Services Console. 
+
+<img src="/MarvinMirror/MarvinMirror/wiki/images/google/console_screen.png" width="250px" height="150x">
+
+3) To enable or choose APIs for your click on 'Library' or 'Enable APIs and services'
+
+<img src="/MarvinMirror/MarvinMirror/wiki/images/google/api_screen.png" width="250px" height="150x">
 
 
 
