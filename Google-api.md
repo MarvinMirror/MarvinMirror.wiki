@@ -1,4 +1,4 @@
-#Log in to Google Cloud Console
+# Log in to Google Cloud Console
 
 For using Google Cloud APIs (in our project we used it for speech recognition and for sending pictures by email) you'll need to sign up to https://cloud.google.com/ with your Google credentials.
 
@@ -16,7 +16,7 @@ At the end you'll see something like this:
 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/google/free.png" width="300px" height="150x">
 
-#Getting Speech API key
+# Getting Speech API key
 
 First, let's create a new project. 
 Click on the drop-down Project menu.
@@ -31,7 +31,13 @@ And then add a new one with self_explanatory name.
 
 It'll take for about a minute to appear on your Project list. 
 
-So check it from the Project drop-down menu once it's there. 
+So change your project from 'My First Project' to the newly created one. 
+
+You'll see Console Panel.
+
+Go to APIs & Services to choose APIs you'll use.
+
+
 
 
 
