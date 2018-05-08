@@ -38,17 +38,17 @@ _is the same as:_
 `functionName(args) {}`
 * Let's get our boilerplate started with creating the function and exporting it to the module's "exports" variable:
 
-<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/init.jpg" max-width="300px">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/init.png" max-width="300px">
 
 * Now let's utilize our manageDOM "buildPopup()" function to create the full screen response overlay.
   * Without an argument, the popup will last the pre-determined allotted time for the response. For development, let's start with an argument of 3000 (3sec) so that we can test repeatedly and quickly.
 
-<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/popup.jpg" max-width="300px">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/popup.png" max-width="300px">
 
 * Grab the popup element with JavaScript's DOM document, create a container div for your text responses, and attach it as a child to the "popup" element.
   * Give your container its class names. I chose "sup" as in "what's up" and "center-div", because our css will place anything with a center-div class in the vertical and horizontal center of its parent div.
 
-<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/dom.jpg" max-width="300px">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/dom.png" max-width="300px">
 
 ---
 #### This is the part of the code that will randomly pick responses. I will briefly explain the logic of the code without going into too much detail. Learning the syntax and understanding the code will be up to you!
@@ -58,20 +58,20 @@ _is the same as:_
   * rand: An integer variable to pick a random response from within the chosen array.
     * "dice" and "rand" could be one variable re-used. For my sanity, however, it's best to keep them separate.
 
-<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/variables.jpg" max-width="300px">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/variables.png" max-width="300px">
 
 * The function will pick whether to choose an array from the generic or by-day arrays based on the result of "dice".
   * Because there are so many more generic responses, I opted for a 70% chance of picking from the generics.
 * The last step is to pick a random response from the chosen array and use the DOM function "innerHTML" to put the text in a div.
 
-<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/logic.jpg" max-width="300px">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/logic.png" max-width="300px">
 
 _"rand" is not so straightforward as "dice". We need to achieve a random (Math.random) integer from a float (Math.floor) that is a valid reference within the length of the array (Math.min)_
 
 #### Almost there! Test your program.
 * In the renderer/index.html file, add the following (or similar) to the bottom of the file.
 
-<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/dev-button.jpg" max-width="300px">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/dev-button.png" max-width="300px">
 
 _This creates a tester button that you can use as much as you want to find bugs or help tweak your program._
 
@@ -87,7 +87,7 @@ _Note: the underscore in front of the filename is important!_
 * In sass/main.scss, import your feature styling with `@import "components/howAreYou";`
 * How you style is up to you. All I've done, since the text will already be centered with "center-div" is:
 
-<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/sass.jpg" max-width="300px">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/sass.png" max-width="300px">
 
 * When you're ready to test your styling, compile it into Marvin's main stylesheet with the following command line code:
 
@@ -98,11 +98,11 @@ _Note: the underscore in front of the filename is important!_
 #### You are not authorized to add an intent to the official Marvin's Mirror. I will show you how to create intents with wit.ai if you would like to make your own mirror.
 * In /src/command_execution, require the howAreYou module:
 
-<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/command-require.jpg" max-width="300px">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/command-require.png" max-width="300px">
 
 * In the same file: add the result.intent with the howAreYou intent.
 
-<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/command-intent.jpg" max-width="300px">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/command-intent.png" max-width="300px">
 
 ---
 
