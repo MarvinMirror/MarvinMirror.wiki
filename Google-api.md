@@ -41,8 +41,38 @@ Next stop is APIs & Services Console.
 
 3) To enable or choose APIs for your click on 'Library' or 'Enable APIs and services'
 
-<img src="/MarvinMirror/MarvinMirror/wiki/images/google/api_screen.png" width="250px" height="150x">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/google/api_console.png" width="250px" height="150x">
 
+Type 'Speech' in a search box. And then choose 'Cloud Speech API' and click on the Enable button.
+
+<img src="/MarvinMirror/MarvinMirror/wiki/images/google/library.png" width="250px" height="150x">
+
+After enabling it you'll ba able to finally get the key.
+
+<img src="/MarvinMirror/MarvinMirror/wiki/images/google/speech_api.png" width="250px" height="150x">
+
+You'll be forwarded automatically to the API & Services dashboard.
+
+<img src="/MarvinMirror/MarvinMirror/wiki/images/google/api_dashboard.png" width="250px" height="150x">
+
+4) Now it's time to find the keys.
+Go the 'Credentials' and create one.
+
+<img src="/MarvinMirror/MarvinMirror/wiki/images/google/credentials.png" width="250px" height="150x">
+
+You'll be asked about the type you need. Choose 'Service account key'
+
+<img src="/MarvinMirror/MarvinMirror/wiki/images/google/credentials_2.png" width="250px" height="150x">
+
+<img src="/MarvinMirror/MarvinMirror/wiki/images/google/credentials_3.png" width="250px" height="150x">
+
+Choose the service account name and your Role will be Owner of the Project
+
+<img src="/MarvinMirror/MarvinMirror/wiki/images/google/credentials_4.png" width="250px" height="150x">
+
+As soon as you finish click Create json file will be downloaded to your Download folder. 
+
+5) Now you'll need to put that info in the proper place inside your project directory.
 
 
 
