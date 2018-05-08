@@ -107,6 +107,11 @@ _Note: the underscore in front of the filename is important!_
 ---
 
 ### Wit.ai
+_This is a little bit trickier to walk through as only Marvin Mirror admins will be allowed to access the main wit.ai account for the mirror. However, the steps will be the same for you for each intent if you are developing for your own mirror._
+* Go to [wit.ai](https://wit.ai) and sign in with your Github or Facebook account.
+* Create or access your mirror project. The first time you sign in, you will have to create and name an app for wit.ai to remember.
+<img src="/MarvinMirror/MarvinMirror/wiki/images/tutorial/command-intent.png" max-width="300px">
+* 
 
 ---
 ### Final Notes:
