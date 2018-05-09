@@ -26,6 +26,16 @@ Because we use these pseudo-environment variables to access our API keys and sen
 1. Navigate to "Settings: Basic" on your left-hand nav menu from the developers dashboard.
 1. Your Client ID and App Secret are available for you at the top of the page.
 ### MARVIN_SLACK: The Slack API
+1. Head to https://api.slack.com/apps and sign in to your slack account
+1. Click "Create New App"
+1. Click on "Add features and functionality" and select functionality you want your app to have
+1. Click on "Install your app to your workplace". By doing this you ask workplace's admin a permission to interact with API. This is how you generate your access token.
+1. After successful completion of previous steps you are all set. OAuth Access Token is available for you in "OAuth and Permission"section. 
 ### MARVIN_WORDNIK: Word of the Day
+1. Head to http://developer.wordnik.com/docs.html
+1. Select endpoint in the section you like. For example "/words.json/wordOfTheDay" in section "words".
+1. Press "Try it out!" at the bottom of expanded endpoint.
+1. Voila! In the "Request URL" you get constructed curl with api_key.
 ### MARVIN_NEWS: Collective News API
+
 ### MARVIN_GMAIL: For Marvin to Email Files (Photo booth)
