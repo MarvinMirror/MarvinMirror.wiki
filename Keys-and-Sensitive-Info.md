@@ -30,12 +30,14 @@ Because we use these pseudo-environment variables to access our API keys and sen
 1. Click "Create New App"
 1. Click on "Add features and functionality" and select functionality you want your app to have
 1. Click on "Install your app to your workplace". By doing this you ask workplace's admin a permission to interact with API. This is how you generate your access token.
-1. After successful completion of previous steps you are all set. OAuth Access Token is available for you in "OAuth and Permission"section. 
+1. After successful completion of previous steps you are all set. OAuth Access Token is available for you in "OAuth and Permission" section. 
 ### MARVIN_WORDNIK: Word of the Day
 1. Head to http://developer.wordnik.com/docs.html
 1. Select endpoint in the section you like. For example "/words.json/wordOfTheDay" in section "words".
 1. Press "Try it out!" at the bottom of expanded endpoint.
 1. Voila! In the "Request URL" you get constructed curl with api_key.
 ### MARVIN_NEWS: Collective News API
-
+1. Go to https://newsapi.org/, click "Get API Key" and register.
+1. After successful registration API Key is available to you.
+1. Click on "getting started guide" and learn about newsapi.org possibilities.
 ### MARVIN_GMAIL: For Marvin to Email Files (Photo booth)
