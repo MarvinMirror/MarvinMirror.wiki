@@ -76,7 +76,7 @@ As soon as you finish click Create json file will be downloaded to your Download
 
 Rename that file to `google_key.json` and for the needs of your mirror project place it in the `config` folder .
 
-Also in the `.env` you'll add the name of the project from your google_key.json("project_id"):
+Also in the `.env` add the name of the project from your google_key.json("project_id"):
 
 ```
 MARVIN_SPEECH_PROJECT_ID=youproject-000000
