@@ -153,18 +153,18 @@ Fill the OAuth 2.0 configurations by choosing:
 
 To select the scope put "https://mail.google.com/" into the textbox below the service scope list.
 
-<img src="/MarvinMirror/MarvinMirror/wiki/images/google/gmail_scope.png" width="200px" height="250x">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/google/gmail_scope.png" width="250px" height="250x">
 
 You can get the Warning Screen. So click on Advanced and choose 'Go to Your_ProjectName(unsafe)'.
 
 <img src="/MarvinMirror/MarvinMirror/wiki/images/google/gmail_warning.png" width="250px" height="150x">
 
-<img src="/MarvinMirror/MarvinMirror/wiki/images/google/gmail_unsafe.png" width="200px" height="150x">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/google/gmail_unsafe.png" width="170px" height="150x">
 
 You’ll be back to the setting the AuthAPI. 
 Click Exchange authorization code for tokens.
 
-<img src="/MarvinMirror/MarvinMirror/wiki/images/google/gmail_unsafe.png" width="250px" height="150x">
+<img src="/MarvinMirror/MarvinMirror/wiki/images/google/gmail_tokens.png" width="250px" height="150x">
 
 And then copy those tokens to `.env`
 
